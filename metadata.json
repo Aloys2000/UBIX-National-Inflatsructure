@@ -1,0 +1,6 @@
+{
+  "name": "UBIX Uganda",
+  "description": "Uganda Business & Innovation Exchange (UBIX) - An AI-powered SaaS platform digitally coordinating Uganda's business and innovation ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
